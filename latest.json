@@ -1,8 +1,8 @@
 {
   "schema": "customer-service-release.v1",
-  "version": "32070194d9cabecc",
-  "sha256": "32070194d9cabecca99eb124d374eec7a06725762628b0c55df78223d93d2d35",
-  "path": "releases/32070194d9cabecca99eb124d374eec7a06725762628b0c55df78223d93d2d35/startup.zip",
-  "bytes": 3063456,
-  "displayVersion": "1.4.9"
+  "version": "09be4da7974fd292",
+  "sha256": "09be4da7974fd292f7ef0ca886389833e44ec7f951fb488eb2f51df88b7f88ca",
+  "path": "releases/09be4da7974fd292f7ef0ca886389833e44ec7f951fb488eb2f51df88b7f88ca/startup.zip",
+  "bytes": 3064414,
+  "displayVersion": "1.4.10"
 }
